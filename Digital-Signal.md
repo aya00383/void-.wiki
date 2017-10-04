@@ -1,8 +1,28 @@
 
 ***
-In this page, common terminologies for digital signal will be captured.
+In this page, common terminologies for digital signal will be captured. One of the motivations for this page was that baud rate is sometimes taken to be the same thing as the bit rate which is not True. Because old modems (as well as some simple digital systems now) didn't have to distinguish them [2], many people still confuse themselves with these terminologies. (if one bit per symbol, then baud rate would be the same as the bit rate.)
+
+* A bit always represents one of the two states. (`binary digit 0` or `binary digit 1`)
+* Digital signals should have (ideally) infinite bandwidth which appears to be obvious if one consider the Fourier analysis to represent digital signals. 
 
 ***
 ![](http://www.electronicdesign.com/sites/electronicdesign.com/files/73824_f1.gif)
 
+# Payload
+In protocol frame, the data is called `payload`
+
+# Overhead
+Non-data bits are called `overhead`
+
 # Bit Rate 
+<img src="http://bit.ly/2xhTklA" align="center" border="0" alt="R=1/T_B" width="76" height="18" />
+
+Here <img src="http://bit.ly/2xTHgLI" align="center" border="0" alt="T_B" width="24" height="18" /> is the length of each bit.
+
+# Baud Rate
+As aforementioned earlier, in old modems, only `one symbol`was taken to express `binary digit 0` and another symbol for `binary digit 1`. In modern digital communication, `a symbol` may have more than `two states` which implies that it may represent `more than one bit`.
+
+***
+# References 
+[1] https://www.rpi.edu/dept/ecse/mps/Bit_%26_Baud_Rate.pdf
+[2] https://en.wikipedia.org/wiki/Baud
