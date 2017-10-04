@@ -15,7 +15,7 @@ In protocol frame, the data is called `payload`
 Non-data bits are called `overhead`
 
 # Bit Rate 
-<img src="http://bit.ly/2xhTklA" align="center" border="0" alt="R=1/T_B" width="76" height="18" />
+<img src="http://bit.ly/2xhTklA" align="center" border="0" alt="R=1/T_B" width="24" height="18" />
 
 Here <img src="http://bit.ly/2xTHgLI" align="center" border="0" alt="T_B" width="24" height="18" /> is the length of each bit.
 
