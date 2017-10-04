@@ -15,10 +15,11 @@ In protocol frame, the data is called `payload`
 Non-data bits are called `overhead`
 
 # Bit Rate 
-<img src="http://bit.ly/2xhTklA" align="center" border="0" alt="R=1/T_B" width="24" height="18" />
+<img src="http://bit.ly/2xhTklA" align="center" border="0" alt="R=1/T_B" width="70" height="18" />
 
+where
 
-Here <img src="http://bit.ly/2xTHgLI" align="center" border="0" alt="T_B" width="24" height="18" /> is the length of each bit.
+<img src="http://bit.ly/2xTHgLI" align="center" border="0" alt="T_B" width="24" height="18" /> is the length of each bit.
 
 # Baud Rate
 As aforementioned earlier, in old modems, only `one symbol`was taken to express `binary digit 0` and another symbol for `binary digit 1`. In modern digital communication, `a symbol` may have more than `two states` which implies that it may represent `more than one bit`.
