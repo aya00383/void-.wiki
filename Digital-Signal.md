@@ -24,9 +24,12 @@ where
 
 # Baud Rate
 As aforementioned earlier, in old modems, only `one symbol`was taken to express `binary digit 0` and another symbol for `binary digit 1`. In modern digital communication, `a symbol` may have more than `two states` which implies that it may represent `more than one bit`.
+One may have encountered the term "9600 baud rate" when playing around with Raspberry pi unit. It simply means that the serial port can transfer maximum of 9600 bits per second. [3]
 
 ***
 # References 
 [1] https://www.rpi.edu/dept/ecse/mps/Bit_%26_Baud_Rate.pdf
 
 [2] https://en.wikipedia.org/wiki/Baud
+
+[3] https://www.setra.com/blog/what-is-baud-rate-and-what-cable-length-is-required-1
