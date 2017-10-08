@@ -1,6 +1,6 @@
 
 ***
-> In this page, common terminologies for digital signal will be captured. One of the motivations for this page was that baud rate is sometimes taken to be the same thing as the bit rate which is not True. Because old modems (as well as some simple digital systems now) didn't have to distinguish them [2], many people still confuse themselves with these terminologies. (if one bit per symbol, then baud rate would be the same as the bit rate.)
+> In this page, common terminologies for digital signal will be captured. One of the motivations for this page was that baud rate is sometimes taken to be the same thing as the bit rate which is not True. Because old modems (as well as some simple digital systems now) didn't have to distinguish them [2], many people still get confused themselves with these terminologies. (if one bit per symbol, then baud rate would be the same as the bit rate.)
 
 * A bit always represents one of the two states. (`binary digit 0` or `binary digit 1`)
 * Digital signals should have (ideally) infinite bandwidth which appears to be obvious if one consider the Fourier analysis to represent digital signals. 
