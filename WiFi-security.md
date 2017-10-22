@@ -11,7 +11,7 @@ Figure. Image from [2]
 
 
 ### 2. WEP (Wired Equivalent Privacy)
-This is least secure option you could have. Modern routers don't even use it because it is too vulnerable. 
+This is least secure option you could have. Modern routers don't even use WEP because it is too vulnerable. 
 
 
 ### 3. WPA (Wi-Fi Protected Access)
