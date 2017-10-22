@@ -26,7 +26,7 @@ WPA2 is supposed to be the strongest security type among WPA, WEP, and WPA2.
 WPS allows easier way to set up wifi network at home but it also opens up easier way to crack your network for hackers.
 
 ### Conclusion
-If security is in a concern, then buy devices that are made in/after the year of 2006. This is because of the fact that WPA2 became available in 2004 and mandatory in 2006.  
+If security is in a concern, then buy devices that are made in/after the year of 2006. This is because of the fact that WPA2 became available in 2004 and became mandatory in 2006.  
 
 Most routers support WPA2 and WPS but you might want to disable WPS when WPA2 is enabled. Once hackers identify your WPS pin (which is easy to find for them), they do not have to go through all the crazy stuffs required by WPA2-PSK (time consuming process for hackers). 
 
