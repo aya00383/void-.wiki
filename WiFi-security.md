@@ -1,7 +1,7 @@
 # Items: WEP, WPA, and WPA2
 
 ***
-There are several ways to secure network when using WIFI. As you know, modern routers provide several options to do so. 
+There are several ways to secure network when using WiFi. As you know, modern routers provide several options to do so. 
 Along with these security modes, there are two famous wireless encryption options: AES (Advanced Encryption Standard) and TKIP (Temporal Key Integrity Protocol). 
 
 ![](https://www.howtogeek.com/wp-content/uploads/2017/07/wpa_top.png)
