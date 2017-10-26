@@ -21,7 +21,7 @@ In this page, introductory level of explanation "How to solve a differential equ
 
    * Separation of Variables
       * Rectangular and Circular Waveguide Analysis 
-   * Method of Characteristics
+   * Method of Characteristics (don't get confused with "characteristic equation")
    * Integral Transform (Fourier Analysis, etc.)
    * Change of Variables  
 
