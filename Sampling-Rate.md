@@ -17,6 +17,7 @@ Nyquist Sampling Theorem
 
 
 Aliasing?
+
 It's the inevitable/imperfect results from the process of reconstruction of the original signal.
 
 ***
