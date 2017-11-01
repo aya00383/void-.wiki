@@ -11,6 +11,9 @@ Figure. [1] Folding sampling
 
 Nyquist frequency shouldn't be confused with Nyquist rate. Nyquist rate is the minimum frequency that satisfies Nyquist sampling criteria. 
 
+
+Nyquist Sampling Theorem > permits a discrete sequences of samples to capture all the information from a continuous-time signal of finite bandwidth.
+
 ***
 # References 
 [1] https://en.wikipedia.org/wiki/Nyquist_frequency
